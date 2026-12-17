@@ -1,0 +1,6 @@
+data/pdfs/
+.venv/
+__pycache__/
+*.pyc
+CLAUDE.md
+STATUS.md

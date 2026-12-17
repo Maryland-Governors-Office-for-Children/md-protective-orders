@@ -1,0 +1,11 @@
+timeperiod,startdate,enddate,actualvalue,targetvalue,forecastvalue,geography,category,subcategory,comment,measurename,numeratormeasurename,denominatormeasurename,subcategorylabel,numerator,denominator,marginoferror,value_status,numeratortargetvalue,numeratorforecastvalue,numeratormarginoferror,numeratorcomment,denominatortargetvalue,denominatorforecastvalue,denominatormarginoferror,denominatorcomment,geography_code,valuetype,confidencelevel
+2025,01/01/2025,12/31/2025,,,,Maryland,Statewide,All,GOC: 1 of 12 months missing (no report for September).,# of Domestic violence protection orders,,,All,,,,withheld,,,,,,,,,24,,
+2024,01/01/2024,12/31/2024,10700,,,Maryland,Statewide,All,,# of Domestic violence protection orders,,,All,,,,ok,,,,,,,,,24,Complete records,
+2023,01/01/2023,12/31/2023,10833,,,Maryland,Statewide,All,,# of Domestic violence protection orders,,,All,,,,ok,,,,,,,,,24,Complete records,
+2022,01/01/2022,12/31/2022,10550,,,Maryland,Statewide,All,,# of Domestic violence protection orders,,,All,,,,ok,,,,,,,,,24,Complete records,
+2021,01/01/2021,12/31/2021,10507,,,Maryland,Statewide,All,,# of Domestic violence protection orders,,,All,,,,ok,,,,,,,,,24,Complete records,
+2020,01/01/2020,12/31/2020,10248,,,Maryland,Statewide,All,,# of Domestic violence protection orders,,,All,,,,ok,,,,,,,,,24,Complete records,
+2019,01/01/2019,12/31/2019,13811,,,Maryland,Statewide,All,,# of Domestic violence protection orders,,,All,,,,ok,,,,,,,,,24,Complete records,
+2018,01/01/2018,12/31/2018,10652,,,Maryland,Statewide,All,,# of Domestic violence protection orders,,,All,,,,ok,,,,,,,,,24,Complete records,
+2017,01/01/2017,12/31/2017,10396,,,Maryland,Statewide,All,,# of Domestic violence protection orders,,,All,,,,ok,,,,,,,,,24,Complete records,
+2016,01/01/2016,12/31/2016,10332,,,Maryland,Statewide,All,,# of Domestic violence protection orders,,,All,,,,ok,,,,,,,,,24,Complete records,
